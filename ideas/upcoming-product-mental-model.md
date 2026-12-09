@@ -49,3 +49,4 @@ Add one line per session: date, what was seen, example.
 
 - 23 Nov 2026: asked for research only (market, learning plan, interview data); asked to save everything to GitHub himself and merge.
 - 26 Nov 2026: weekend deadline plan for job dashboard; asked Claude to learn his mental model for a future psychology-based product.
+- 9 Dec 2026: very short ask ("Job search kr bhai"), then quick nudges ("Ban gya tha woh last time", "sari updation le le, humne agent bhi banaye the"). Expects Claude to catch up on what he already built and reuse it, not restart. He builds tools (dashboards, agents) between sessions and expects them to be used.

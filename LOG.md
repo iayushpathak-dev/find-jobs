@@ -2,6 +2,14 @@
 
 Har step yahan likha jata hai, taaki ye repo memory ki tarah kaam kare. Newest upar.
 
+## 9 Dec 2026 (thread: fresh job search)
+- 08:58 UTC: Ayush: "Job search kr bhai". Read repo + project memory first.
+- Found that since 26 Nov Ayush built (in common-portfolio): /findjobs dashboard with login, resume builder, and an "Agents" tab (Hunter -> Probe -> Coach -> Closer). Agents data is written by Claude via POST /api/findjobs/agents/ingest with OPS_AGENT_SECRET. Hyderabad + Indeed + YC added as sources on 3 Dec.
+- Searched: Indeed 13 searches (NCR, Bengaluru, Hyderabad, remote), YC, career pages. 15 JDs read.
+- Scored 8 new jobs: jobs/search-2026-12-09.md. Top: Apple Sr UI Engineer Hyderabad (82), FurtherAI remote (82, US overlap), Fairdeal.Market Gurugram (80, best odds ~12%). Deloitte Gurugram React role is filled.
+- Dashboard payload ready (validated against lib/ops/schema.ts): jobs/dashboard-ingest-2026-12-09.json. Not pushed: this session has no OPS_AGENT_SECRET.
+- Nothing applied, no mail sent.
+
 ## 26 Nov 2026 (thread: private job dashboard plan)
 - 03:21 UTC: Ayush: by weekend be ready to send applications from Monday. Wants a private jobs dashboard in the portfolio (one fixed user id + password), job priorities, mock interviews per job, chance-of-selection %, resume tailored per job (format coming), impact content from local projects. Research only for now.
 - Read existing repo research (shortlist, companies, profile, learning plan, portfolio raw read).

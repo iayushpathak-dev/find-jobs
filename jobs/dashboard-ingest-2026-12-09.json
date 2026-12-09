@@ -1,0 +1,538 @@
+{
+ "mode": "merge",
+ "data": {
+  "run": {
+   "state": "idle",
+   "activity": "",
+   "lastResult": "9 Dec search: 8 new jobs scored, see find-jobs jobs/search-2026-12-09.md"
+  },
+  "tasks": [
+   {
+    "id": "job-apple-sr-ui-web-hyd",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Senior UI Engineer - Web, Apple",
+    "ref": "Apple",
+    "when": "Posted 4 Nov",
+    "link": "https://to.indeed.com/aakyd4m4lq2r",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Hyderabad"
+     },
+     {
+      "label": "Score",
+      "value": "82/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~4%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "4-8 yrs. React + TS, design systems, perf, WCAG. LLM integration, AI UI and SSE as plus = RAG assistant work."
+     },
+     {
+      "label": "Gaps",
+      "value": "Hyderabad move. Huge competition. Storybook, AEM, D3 missing."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 8.2
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-furtherai-fe-india",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Software Engineer - Frontend (India), FurtherAI (YC)",
+    "ref": "FurtherAI (YC)",
+    "when": "Posted live 8 Dec",
+    "link": "https://www.ycombinator.com/companies/furtherai/jobs/lsRlYUA-software-engineer-frontend-india",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Remote India"
+     },
+     {
+      "label": "Score",
+      "value": "82/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~3%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "Rs 40-75 LPA band. 5-6+ yrs React + TS, AI product company."
+     },
+     {
+      "label": "Gaps",
+      "value": "Needs 4 hr overlap with US Pacific (about 10:30 PM-2:30 AM IST)."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 8.2
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-fairdeal-sr-fe-ggn",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Senior Frontend Engineer (React + Node.js), Fairdeal.Market",
+    "ref": "Fairdeal.Market",
+    "when": "Posted 4 Dec",
+    "link": "https://to.indeed.com/aa4hwhkrndtb",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Gurugram"
+     },
+     {
+      "label": "Score",
+      "value": "80/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~12%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "5+ yrs. New app from zero, perf, Core Web Vitals, data-heavy UI. AI-first: Claude daily, build AI skills and agents."
+     },
+     {
+      "label": "Gaps",
+      "value": "Own design system, Vite build tuning, Node, auth/RBAC from scratch."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 8.0
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-sarvam-sr-fe-blr",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Senior Frontend Engineer (Arya), Sarvam AI",
+    "ref": "Sarvam AI",
+    "when": "Posted Oct (not shown)",
+    "link": "https://careers.kula.ai/sarvam-ai/18220/apply",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Bengaluru on-site"
+     },
+     {
+      "label": "Score",
+      "value": "77/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~4%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "Next.js App Router, RSC, TanStack Query, Zod, SSE, chat UIs."
+     },
+     {
+      "label": "Gaps",
+      "value": "Bengaluru on-site. Jotai, shadcn, Playwright. Check still open."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 7.7
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-teamviewer-sr-fe-noida",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Senior Software Engineer (Front End), TeamViewer",
+    "ref": "TeamViewer",
+    "when": "Posted 30 Sep",
+    "link": "https://to.indeed.com/aa7ccfp6hyzq",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Noida"
+     },
+     {
+      "label": "Score",
+      "value": "76/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~5%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "6+ yrs. React, TS, Zustand/TanStack, CWV, WCAG, Claude Code."
+     },
+     {
+      "label": "Gaps",
+      "value": "Micro-frontends, Nx, Storybook, Playwright, OIDC. 10 weeks old."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 7.6
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-sabre-sr-ui-blr",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Senior Software Engineer (UI), Sabre",
+    "ref": "Sabre",
+    "when": "Posted 3 Dec",
+    "link": "https://to.indeed.com/aacvvb26tjb7",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Bengaluru hybrid"
+     },
+     {
+      "label": "Score",
+      "value": "75/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~10%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "5+ yrs. React + Redux + TS, Node basics, Jest/RTL. All must-haves match."
+     },
+     {
+      "label": "Gaps",
+      "value": "Bengaluru. Less AI."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 7.5
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-genpact-sr-fe-4b-noida",
+    "kind": "job",
+    "stage": "researched",
+    "title": "Sr. Frontend Engineer 4B, Genpact",
+    "ref": "Genpact",
+    "when": "Posted 25 Nov",
+    "link": "https://to.indeed.com/aanjv7ccwhwg",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Noida hybrid"
+     },
+     {
+      "label": "Score",
+      "value": "70/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~7%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "Feature ownership, mentoring, design system, perf. NCR day shift."
+     },
+     {
+      "label": "Gaps",
+      "value": "Angular listed too. Thin JD."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 7.0
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   },
+   {
+    "id": "job-thales-ui-dev-noida",
+    "kind": "job",
+    "stage": "researched",
+    "title": "UI Developer, Thales",
+    "ref": "Thales",
+    "when": "Posted 25 Nov",
+    "link": "https://to.indeed.com/aac9smt2lr78",
+    "details": [
+     {
+      "label": "Place",
+      "value": "Noida"
+     },
+     {
+      "label": "Score",
+      "value": "68/100"
+     },
+     {
+      "label": "Shortlist chance (cold)",
+      "value": "~10%"
+     },
+     {
+      "label": "Why it fits",
+      "value": "React, Next.js SSR/SSG, TS, Tailwind, MUI, Jest: near full match."
+     },
+     {
+      "label": "Gaps",
+      "value": "3-5 yrs level, lower pay. Backup only."
+     }
+    ],
+    "steps": [
+     {
+      "category": "hunt",
+      "agentId": "hunter",
+      "title": "Found on 9 Dec search",
+      "status": "done"
+     },
+     {
+      "category": "research",
+      "agentId": "probe",
+      "title": "JD read and scored",
+      "status": "done"
+     },
+     {
+      "category": "prep",
+      "agentId": "coach",
+      "title": "Prep plan, resume brief, mail",
+      "status": "todo"
+     }
+    ],
+    "snapshots": [
+     {
+      "at": "2026-12-09",
+      "label": "Scored",
+      "values": {
+       "fitScore": 6.8
+      }
+     }
+    ],
+    "next": [
+     "Ayush: yes or no for resume brief + mail"
+    ]
+   }
+  ],
+  "reports": [
+   {
+    "date": "2026-12-09",
+    "headline": "8 new jobs scored. Top: Apple Hyderabad, FurtherAI remote, Fairdeal Gurugram.",
+    "metrics": {
+     "found": 30,
+     "shortlisted": 8,
+     "applied": 0
+    },
+    "changesMade": [
+     "Searched Indeed (13 searches), YC, career pages",
+     "Deloitte Gurugram React role is filled"
+    ],
+    "wins": [],
+    "losses": [],
+    "conclusion": "Best odds: Fairdeal (fresh, Gurugram, AI-first). Best upside: Apple, FurtherAI.",
+    "next": [
+     "Ayush picks jobs for resume brief + mail",
+     "Answer: Hyderabad/Bengaluru OK?"
+    ]
+   }
+  ]
+ }
+}
