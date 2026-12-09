@@ -9,6 +9,7 @@ Har step yahan likha jata hai, taaki ye repo memory ki tarah kaam kare. Newest u
 - Scored 8 new jobs: jobs/search-2026-12-09.md. Top: Apple Sr UI Engineer Hyderabad (82), FurtherAI remote (82, US overlap), Fairdeal.Market Gurugram (80, best odds ~12%). Deloitte Gurugram React role is filled.
 - Dashboard payload ready (validated against lib/ops/schema.ts): jobs/dashboard-ingest-2026-12-09.json. Not pushed: this session has no OPS_AGENT_SECRET.
 - Nothing applied, no mail sent.
+- 09:07 UTC: Ayush: "Apply kro sabko" (all 8). Wrote apply pack with short notes per job: jobs/apply-2026-12-09.md. No Chrome browser connected to this session, so applying waits for Ayush to open Chrome with the Claude extension.
 
 ## 26 Nov 2026 (thread: private job dashboard plan)
 - 03:21 UTC: Ayush: by weekend be ready to send applications from Monday. Wants a private jobs dashboard in the portfolio (one fixed user id + password), job priorities, mock interviews per job, chance-of-selection %, resume tailored per job (format coming), impact content from local projects. Research only for now.
